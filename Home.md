@@ -46,3 +46,11 @@ Note, the `make` that comes with IBM i will produce a `make: 1254-051 Equal sign
 
     $ git clone git@github.com:aaronbartell/jffi.git && cd jffi
     $ ant jar
+
+Upon successful completion of the build process then you need to copy `dist/jffi-ppc-OS400.jar` to `archive/`.
+
+    $ cp dist/jffi-ppc-OS400.jar archive/
+
+Run tests.
+
+    $ ant test
